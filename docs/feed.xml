@@ -38,13 +38,6 @@
       <pubDate>Tue, 14 Apr 2026 14:49:22 +0000</pubDate>
     </item>
     <item>
-      <title>Quantum-Inspired Hamiltonian Descent for Mixed-Integer Quadratic Programming</title>
-      <link>https://www.semanticscholar.org/paper/019a75f1df24f379a909ed29aab610ac7c584038</link>
-      <description>No abstract available.</description>
-      <guid isPermaLink="false">title:quantuminspired hamiltonian descent for mixedinteger quadratic programming|shreya chaudhary|2026</guid>
-      <pubDate>Tue, 14 Apr 2026 14:57:01 +0000</pubDate>
-    </item>
-    <item>
       <title>On the Hilbert length of graded modules</title>
       <link>https://www.semanticscholar.org/paper/00b1319a48d11ddf9ca8beafb63b405e78703216</link>
       <description>Let $S=K[x_1,\ldots,x_n]$ be the ring of polynomials in $n$ variables over an arbitrary field $K$. Given a finitely generated graded $S$-module $M$, its Hilbert length, denoted by $\operatorname{hlength}(M)$, is the minimal length of a Hilbert decomposition of $M$. We prove that $\operatorname{hlength}(M)$ can be computed by solving an integer linear programming defined in terms of the coefficients of the numerator of the Hilbert series of $M$. We show that $\operatorname{hlength}(M)\geq e(M)$, where $e(M)$ is the multiplicity of $M$, and the equality holds if and only if $\operatorname{hlength}(M)=\dim(M)$. Also, we compute the Hilbert length of $M=S/I$, where $I$ is a monomial complete intersection.</description>
